@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Parity Quest</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div class="brand">Parity Quest</div>
+      <div class="stats">
+        <span>⚡ <b id="xp">0</b> XP</span>
+        <span>🔥 <b id="streak">0</b></span>
+      </div>
+      <div class="progress-track">
+        <div id="progressBar" class="progress-bar"></div>
+      </div>
+    </header>
+
+    <section id="gameCard" class="card">
+      <div id="roundTag" class="tag"></div>
+      <h1 id="questionTitle"></h1>
+      <p id="questionSub" class="sub"></p>
+
+      <div id="visual"></div>
+      <div id="answers" class="answers"></div>
+
+      <div id="hintBox" class="hint-box hidden"></div>
+      <div id="feedback" class="feedback hidden"></div>
+
+      <div class="controls">
+        <button id="hintBtn" class="btn ghost">💡 Hint</button>
+        <button id="checkBtn" class="btn primary" disabled>Check</button>
+        <button id="continueBtn" class="btn primary hidden">Continue</button>
+      </div>
+    </section>
+
+    <section id="reportCard" class="card hidden">
+      <div class="tag">🏆 Mastery Report</div>
+      <h1>Session complete</h1>
+      <p id="reportSummary" class="sub"></p>
+      <div id="masteryReport" class="report-grid"></div>
+      <button id="restartBtn" class="btn primary">Play again</button>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
